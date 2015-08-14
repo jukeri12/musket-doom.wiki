@@ -4,3 +4,4 @@ Musket-Doom is a Doom total conversion / stand-alone game project that modifies 
 
 ## Additional info
 
+[Design document](https://github.com/jukeri12/musket-doom/wiki/Design)
