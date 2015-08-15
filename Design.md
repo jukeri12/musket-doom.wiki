@@ -1,6 +1,6 @@
 ## Basic Idea
 
-Modify Doom to resemble Victorian-era muskets and swords.
+Modify Doom to resemble something like napoleonic muskets and swords.
 
 ## Weapons
 
@@ -20,7 +20,13 @@ _A musket rifle for long-range encounters. Inaccurate and slow, but impressive d
  - More accurate than the pistol but no sniper rifle either.
  - Impressive damage.
 
-4. **More weapons?**
+4. **Thrown bombs**
+_A bomb thrown over a short distance, nice damage._
+ - Found in the map? Picked up from depots or just as a Doom pickupable?
+ - Can only carry 1 or 2 bombs.
+ - Area of effect.
+
+5. **More weapons?**
 
 ## Map Design
 In general, the maps are open, and as large as the PrBoom engine can handle them. Hills, moats, and solitary houses litter more rural battlegrounds. There could be maps situated in towns. Battles would then be fought in town squares, streets, markets and such places. 
