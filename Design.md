@@ -1,4 +1,4 @@
-## Basic Idea
+# Basic Idea
 
 Modify Doom to resemble something like napoleonic muskets and swords.
 
@@ -32,3 +32,23 @@ _A bomb thrown over a short distance, nice damage._
 In general, the maps are open, and as large as the PrBoom engine can handle them. Hills, moats, and solitary houses litter more rural battlegrounds. There could be maps situated in towns. Battles would then be fought in town squares, streets, markets and such places. 
 
 One other idea is to recreate real battlegrounds. Not entirely to scale due to Doom's limitations, but so that they resemble real places and have their names.
+
+
+# Design process
+
+Keep in mind. After each stage, test, test and test, until your fingers bleed and your brains are mush. Broken code and glitched assets are not good.
+
+1. **Implement**
+ - Make changes to code that have been described in this document. Test.
+
+2. **Beautify**
+ - Create the art necessary to get that musket warfare feeling in the game. Test for broken and ugly graphics.
+
+3. **Clean up**
+ - As this is a total conversion, the code should be cleaned of as much "junk" as possible. This will not be Doom-compatible as it makes changes to the core code.
+
+4. **Playtest**
+ - Simple. Play the game. Try to stretch the limits of PrBoom's netcode.
+
+5. **Create release versions**
+ - Create binaries of the game for atleast Windows and Linux. Next stop, maybe port to Raspberry Pi and Mac OSX.
