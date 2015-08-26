@@ -45,6 +45,8 @@ The format is this: A release is listed, after which hopefully everything that i
 
    -Gun smoke
 
+   -A random/distance factor to damage
+
    -New sector tags for
 
         ->water (deep and shallow) (slows movement, lowers viewheight, changes sound of steps)
