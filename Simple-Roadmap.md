@@ -45,8 +45,6 @@ The format is this: A release is listed, after which hopefully everything that i
 
    -Gun smoke
 
-   -A random/distance factor to damage
-
    -New sector tags for
 
         ->water (deep and shallow) (slows movement, lowers viewheight, changes sound of steps)
@@ -56,11 +54,22 @@ The format is this: A release is listed, after which hopefully everything that i
         ->long fall (a simulated area of fatal fall damage, kills instantly upon touching)
 
 
+**5. Polish and balance existing features
+
+   -All of those mentioned in pt. 4
+
+   -Adjust reload times for all weapons (so that switching does not take ages and loading a pistol does not take the same amount of time as loading the rifle)
+
+   -A random/distance factor to damage
+
+
 **5. Consider implementing features that were only speculated prior to this release?**
 
    -Handheld bombs
 
    -Bleeding effect, triggered by a sword slash for example
+
+   -Health system rudimentary revamp? (Injuries, like crippling hits, or lower health = lower movespeed?)
 
    -Mounted cannons?
 
