@@ -13,13 +13,13 @@ The format is this: A release is listed, after which hopefully everything that i
 
 **1. Fix, balance and beautify the current 3 to 4 maps (Try to follow the generic mapping guide)**
 
-   -Make new textures for the maps
+   -Make new textures for the maps **(50% complete)**
 
-   -Edit the maps with aforementioned new textures
+   -Edit the maps with aforementioned new textures **(25% complete)**
 
    -Create props, ammo drops, etc,
 
-   -Balance the maps (symmetry etc.)
+   -Balance the maps (symmetry etc.) **(25% complete)**
 
    -Compile the maps into Musket Doom's .WAD
 
@@ -43,7 +43,7 @@ The format is this: A release is listed, after which hopefully everything that i
 
    -Echoing gunshot sound
 
-   -Gun smoke
+   -Gun smoke **(50% done)**
 
    -New sector tags for
 
@@ -57,8 +57,6 @@ The format is this: A release is listed, after which hopefully everything that i
 **5. Polish and balance existing features
 
    -All of those mentioned in pt. 4
-
-   -Adjust reload times for all weapons (so that switching does not take ages and loading a pistol does not take the same amount of time as loading the rifle)
 
    -A random/distance factor to damage
 
