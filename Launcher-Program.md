@@ -10,3 +10,5 @@ Musket Doom needs some sort of a launcher program for at least client use and ma
 4. What features does the finished game have?
 5. What control options should the launcher support? As in command-line parameters.
 6. Should server configurations be saveable/loadable when running the launcher program?
+
+# Concept
